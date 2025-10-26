@@ -1,0 +1,9 @@
+Planet,Avg_Temperature_C,Gravity_mps2,Day_Length_hours,Solar_Radiation_Wm2
+Mercury,167,3.7,1407.5,9126.0
+Venus,464,8.87,5832.5,2613.0
+Earth,15,9.8,24.0,1361.0
+Mars,-65,3.71,24.6,586.0
+Jupiter,-110,24.79,9.9,50.0
+Saturn,-140,10.44,10.7,15.0
+Uranus,-195,8.69,17.2,3.7
+Neptune,-200,11.15,16.1,1.5
